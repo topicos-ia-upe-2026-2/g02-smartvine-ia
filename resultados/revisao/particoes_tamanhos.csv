@@ -1,0 +1,8 @@
+particao,imagens,linhas
+train,242,242
+test,58,58
+train_masked,110,110
+test_masked,27,27
+train_berries,62,3956
+val_berries,24,1466
+test_berries,25,1927

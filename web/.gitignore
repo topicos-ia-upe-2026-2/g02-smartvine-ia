@@ -1,0 +1,11 @@
+# Variáveis de ambiente
+.env*.local
+
+# Dependências e build
+node_modules
+.next/
+next-env.d.ts
+*.tsbuildinfo
+
+# Sistema
+.DS_Store
