@@ -1,43 +1,29 @@
+# Segredos e credenciais
+.env
+.env.*
+!.env.example
+
 # Python
 __pycache__/
-*.py[cod]
+*.pyc
 .venv/
 venv/
+
+# Banco local e saídas antigas (a E3 não grava imagens/CSV no servidor)
+backend/*.db
+backend/outputs/
+
+# Pesos baixados automaticamente pelo Ultralytics (B0)
+*.pt
+!backend/modelos/*.pt
+
+# Dataset (obtido do repositório oficial do WGISD)
+wgisd/
+
+# Saídas pesadas dos treinos da revisão (README §12)
+resultados/revisao/dataset_mascaras/
+resultados/revisao/runs/
 .ipynb_checkpoints/
 
-# Pacotes e builds
-build/
-dist/
-*.egg-info/
-
-# Ambientes e credenciais — NUNCA versionar
-.env
-*.pem
-*.key
-credentials.json
-secrets/
-
-# Dados e artefatos pesados — usar link externo (Drive/Hugging Face)
-data/*
-!data/.gitkeep
-*.csv
-*.json
-*.parquet
-*.zip
-*.tar.gz
-*.h5
-*.pkl
-*.pt
-*.pth
-*.onnx
-*.safetensors
-*.ckpt
-
-# Mas mantenha versões pequenas e essenciais, se necessário:
-!data/exemplo-pequeno.csv
-
-# Sistema operacional / editor
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
+# Pesos do modelo ajustado (cópia da E2)
+!weights/*.pt
