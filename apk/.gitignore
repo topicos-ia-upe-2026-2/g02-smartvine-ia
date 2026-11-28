@@ -1,0 +1,21 @@
+node_modules/
+dist/
+
+# Copiados por scripts/copiar-assets.mjs (a fonte fica em ../backend/modelos)
+public/modelos/
+public/opencv/
+
+# Gradle / Android Studio
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+*.keystore
+*.jks
+keystore.properties
+
+.DS_Store
