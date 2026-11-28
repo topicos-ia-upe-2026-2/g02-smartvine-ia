@@ -1,0 +1,107 @@
+{
+  "modelo": "best.onnx",
+  "ambiente": {
+    "python": "3.13.17",
+    "sistema": "Linux-6.18.56-x86_64-with-glibc2.34",
+    "processador": "x86_64"
+  },
+  "condicoes": {
+    "iou": 0.5,
+    "conf": 0.25,
+    "imgsz": 640,
+    "retina_masks": true
+  },
+  "test_masked": {
+    "imagens": 27,
+    "mascara": {
+      "TP": 330,
+      "FP": 100,
+      "FN": 78,
+      "P": 0.7674418604651163,
+      "R": 0.8088235294117647,
+      "F1": 0.7875894988066826,
+      "MAE_contagem": 2.1481481481481484
+    },
+    "caixa": {
+      "TP": 322,
+      "FP": 108,
+      "FN": 86,
+      "P": 0.7488372093023256,
+      "R": 0.7892156862745098,
+      "F1": 0.7684964200477327,
+      "MAE_contagem": 2.1481481481481484
+    }
+  },
+  "test": {
+    "imagens": 58,
+    "caixa": {
+      "TP": 674,
+      "FP": 241,
+      "FN": 176,
+      "P": 0.7366120218579235,
+      "R": 0.7929411764705883,
+      "F1": 0.7637393767705383,
+      "MAE_contagem": 2.1551724137931036
+    }
+  },
+  "bagas": {
+    "imagens_com_anotacao": 58,
+    "bagas_medidas": 3648,
+    "bagas_corretas": 3515,
+    "precisao_localizacao": 0.964
+  },
+  "latencia_ms_por_imagem": {
+    "renderizacao": {
+      "media": 37.9,
+      "p50": 37.3,
+      "p95": 44.8,
+      "max": 48.3
+    },
+    "pre_processamento": {
+      "media": 1.2,
+      "p50": 1.2,
+      "p95": 1.3,
+      "max": 3.0
+    },
+    "inferencia": {
+      "media": 83.7,
+      "p50": 82.2,
+      "p95": 95.4,
+      "max": 97.9
+    },
+    "pos_processamento": {
+      "media": 715.8,
+      "p50": 619.8,
+      "p95": 1186.0,
+      "max": 1591.2
+    },
+    "total": {
+      "media": 800.7,
+      "p50": 700.2,
+      "p95": 1272.2,
+      "max": 1679.7
+    }
+  },
+  "exemplos": [
+    {
+      "tipo": "falha",
+      "imagem": "CFR_1666",
+      "F1_mascara": 0.545
+    },
+    {
+      "tipo": "falha",
+      "imagem": "CFR_1651",
+      "F1_mascara": 0.667
+    },
+    {
+      "tipo": "sucesso",
+      "imagem": "CDY_2054",
+      "F1_mascara": 0.903
+    },
+    {
+      "tipo": "sucesso",
+      "imagem": "CDY_2043",
+      "F1_mascara": 0.909
+    }
+  ]
+}

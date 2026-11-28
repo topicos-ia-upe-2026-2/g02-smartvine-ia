@@ -1,0 +1,8 @@
+,train,test,train_masked,test_masked,train_berries,val_berries,test_berries
+train,242,0,110,0,62,24,0
+test,0,58,0,27,0,0,25
+train_masked,110,0,110,0,27,10,0
+test_masked,0,27,0,27,0,0,13
+train_berries,62,0,27,0,62,0,0
+val_berries,24,0,10,0,0,24,0
+test_berries,0,25,0,13,0,0,25

@@ -1,0 +1,16 @@
+config,camera,imagens,bagas_medidas,bagas_corretas,precisao_localizacao,diametro_medio_px,diametro_dp_px,suporte_borda_medio,tempo_medio_ms
+"E3 (original, 6–32 px)",todas,58,3648,3515,0.964,34.6,11.08,0.835,747.0
+"E3 (original, 6–32 px)",dslr,49,3062,2953,0.964,34.36,10.87,0.832,729.7
+"E3 (original, 6–32 px)",smartphone,9,586,562,0.959,35.85,12.06,0.853,841.3
+E3 redimensionada p/ 640 px,todas,58,7,7,1.0,45.71,5.33,0.979,209.1
+E3 redimensionada p/ 640 px,dslr,49,6,6,1.0,46.93,4.77,0.976,207.4
+E3 redimensionada p/ 640 px,smartphone,9,1,1,1.0,38.4,0.0,1.0,218.5
+"suporte de borda ≥ 0,6",todas,58,3633,3499,0.963,34.54,11.04,0.838,742.1
+"suporte de borda ≥ 0,6",dslr,49,3050,2940,0.964,34.3,10.83,0.835,725.0
+"suporte de borda ≥ 0,6",smartphone,9,583,559,0.959,35.83,12.02,0.856,835.1
+faixa por escala (vinho 6–18 mm),todas,58,3115,3031,0.973,42.57,13.54,0.808,744.4
+faixa por escala (vinho 6–18 mm),dslr,49,2580,2515,0.975,42.35,13.48,0.804,727.1
+faixa por escala (vinho 6–18 mm),smartphone,9,535,516,0.964,43.63,13.77,0.828,838.8
+"escala (vinho) + suporte ≥ 0,6",todas,58,3084,3003,0.974,42.48,13.49,0.814,740.7
+"escala (vinho) + suporte ≥ 0,6",dslr,49,2556,2492,0.975,42.23,13.43,0.81,724.8
+"escala (vinho) + suporte ≥ 0,6",smartphone,9,528,511,0.968,43.69,13.7,0.833,827.3
