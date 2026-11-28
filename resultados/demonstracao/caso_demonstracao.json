@@ -1,0 +1,18 @@
+{
+  "imagem": "dados_exemplo/CDY_2054.jpg",
+  "pixels_por_cm": 42.0,
+  "opcoes": "padrão (filtro de suporte de borda desligado, faixa geral, até 5 bagas por cacho)",
+  "cachos_detectados": 14,
+  "cachos_medidos": 12,
+  "bagas_medidas": 51,
+  "diametro_medio_mm_lote": 9.52,
+  "latencia_ms_execucao_unica": {
+    "pre_processamento": 2.5,
+    "inferencia": 931.9,
+    "pos_processamento": 840.3,
+    "total": 1774.7
+  },
+  "observacao_latencia": "Uma execução, com a primeira inferência (aquecimento do ONNX Runtime). A latência de referência, medida em 58 imagens, está em resultados/metricas/prototipo_e3.json (0,80 s/imagem em média).",
+  "ambiente": "x86_64 Linux, Python 3.13.17, ONNX Runtime 1.32 (CPU)",
+  "data": "28/11/2026"
+}
