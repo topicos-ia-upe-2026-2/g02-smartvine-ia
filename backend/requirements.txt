@@ -1,0 +1,25 @@
+# API SmartVine (E3) — testado com Python 3.13 em CPU
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+pydantic-settings>=2.2.0
+sqlalchemy>=2.0
+ultralytics==8.4.*
+onnxruntime>=1.18
+opencv-python-headless>=4.10
+numpy>=1.26
+
+# Clientes / scripts de avaliação
+requests>=2.31
+tabulate>=0.9
+matplotlib>=3.8
+
+# Notebook da revisão técnica (notebooks/SmartVine_E3_revisao.ipynb)
+pandas>=2.0
+scipy>=1.11
+pyyaml>=6.0
+jupyter>=1.0
+
+# MySQL opcional (descomente se usar DB_URL=mysql+pymysql://...)
+# pymysql>=1.1
+# cryptography>=42
